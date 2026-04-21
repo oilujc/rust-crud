@@ -1,0 +1,30 @@
+# Build output
+/target/
+**/target/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rust debugger
+rust_dbg_*
+
+# Cargo lock (optional - uncomment if building a library)
+# Cargo.lock
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
